@@ -1,0 +1,1 @@
+Duplicator Pro, hosted by IT4Causes. Database backups take place daily, and full backups weekly. The backups are stored on Viridiant's OneDrive.
