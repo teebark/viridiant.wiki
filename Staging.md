@@ -1,1 +1,1 @@
-The [staging site](https://awbwlbkp.wpengine.com) is controlled by Nexcess from their cpanel page. 
+The [staging site](https://908ec7c150.nxcli.io/) is controlled by Nexcess from their cpanel page. 
